@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TheDivineTaste.Api", "TheDivineTaste.Api\TheDivineTaste.Api.csproj", "{430D69B9-2AD5-473C-9FA3-3D62FE970624}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TheDivineTaste.Core", "TheDivineTaste.Core\TheDivineTaste.Core.csproj", "{41F6D111-44F8-4F0F-A1CA-4E1AECD2DFDB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TheDivineTaste.Infrastructure", "TheDivineTaste.Infrastructure\TheDivineTaste.Infrastructure.csproj", "{D2A46E59-B907-4D2B-8B17-2D0EE28804F5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{430D69B9-2AD5-473C-9FA3-3D62FE970624}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{430D69B9-2AD5-473C-9FA3-3D62FE970624}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{430D69B9-2AD5-473C-9FA3-3D62FE970624}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{430D69B9-2AD5-473C-9FA3-3D62FE970624}.Release|Any CPU.Build.0 = Release|Any CPU
+		{41F6D111-44F8-4F0F-A1CA-4E1AECD2DFDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41F6D111-44F8-4F0F-A1CA-4E1AECD2DFDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41F6D111-44F8-4F0F-A1CA-4E1AECD2DFDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41F6D111-44F8-4F0F-A1CA-4E1AECD2DFDB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D2A46E59-B907-4D2B-8B17-2D0EE28804F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2A46E59-B907-4D2B-8B17-2D0EE28804F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2A46E59-B907-4D2B-8B17-2D0EE28804F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2A46E59-B907-4D2B-8B17-2D0EE28804F5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
