@@ -35,7 +35,7 @@ namespace TheDivineTaste.Infrastructure.Services
                                 CreatedAt,
                                 IsApproved
                             FROM tbl_Booking
-                            ORDER BY CreatedAt DESC";
+                            ORDER BY Id DESC";
 
                 var results = await _dbConnection.QueryAsync<Booking>(sql);
 
