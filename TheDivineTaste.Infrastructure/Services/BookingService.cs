@@ -19,34 +19,71 @@ namespace TheDivineTaste.Infrastructure.Services
             _logger = logger;
         }
 
+        // public async Task<List<Booking>> GetAllBooking()
+        // {
+        //     try
+        //     {
+        //         var sql = @"SELECT 
+        //                         Id,
+        //                         Name,
+        //                         Email,
+        //                         Phone,
+        //                         CONVERT(varchar(10), Date, 120) AS Date,
+        //                         CONVERT(varchar(5), Time, 108) AS Time,
+        //                         People,
+        //                         Message,
+        //                         CreatedAt,
+        //                         IsApproved
+        //                     FROM tbl_Booking
+        //                     ORDER BY Id DESC";
+
+        //         var results = await _dbConnection.QueryAsync<Booking>(sql);
+
+        //         return results.ToList();
+        //     }
+        //     catch (Exception ex)
+        //     {
+        //         _logger.LogError(ex, "Error fetching all bookings");
+        //         return new List<Booking>();
+        //     }
+        // }
+
+
+        // public async Task<List<Booking>> GetAllBooking()
+        // {
+        //     try
+        //     {
+        //         var results = await _dbConnection.QueryAsync<Booking>(
+        //             "sp_GetAllBookings",
+        //             commandType: CommandType.StoredProcedure
+        //         );
+        //         return results.ToList();
+        //     }
+        //     catch (Exception ex)
+        //     {
+        //         _logger.LogError(ex, "Error fetching all bookings");
+        //         return new List<Booking>();
+        //     }
+        // }
+
+
+
         public async Task<List<Booking>> GetAllBooking()
-        {
-            try
-            {
-                var sql = @"SELECT 
-                                Id,
-                                Name,
-                                Email,
-                                Phone,
-                                CONVERT(varchar(10), Date, 120) AS Date,
-                                CONVERT(varchar(5), Time, 108) AS Time,
-                                People,
-                                Message,
-                                CreatedAt,
-                                IsApproved
-                            FROM tbl_Booking
-                            ORDER BY Id DESC";
+{
+    try
+    {
+        var bookings = await _dbConnection.QueryAsync<Booking>(
+            "sp_GetAllBookings",
+            commandType: CommandType.StoredProcedure);
 
-                var results = await _dbConnection.QueryAsync<Booking>(sql);
-
-                return results.ToList();
-            }
-            catch (Exception ex)
-            {
-                _logger.LogError(ex, "Error fetching all bookings");
-                return new List<Booking>();
-            }
-        }
+        return bookings.ToList();
+    }
+    catch (Exception ex)
+    {
+        _logger.LogError(ex, "Error fetching bookings");
+        throw;
+    }
+}
 
 
         public async Task<(bool Success, string? Message)> CreateBookingAsync(Booking request)
